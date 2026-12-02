@@ -1,6 +1,6 @@
 # Fernando Fauth
 
-**AI Systems Engineer · Software Engineer**
+**Applied AI Engineer · AI Engineer · Software Engineer · Founder of Foloon · Creative Mind**
 
 Developer, creator, and technology enthusiast. Focused on AI systems, agents, and automation, with 15+ years of experience in software engineering, architecture, integrations, and technical leadership on international projects.
 
